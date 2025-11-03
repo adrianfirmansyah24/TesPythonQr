@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Hasil</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background-color: #f7f7f7; padding: 50px; }
+    .card { background: white; padding: 30px; border-radius: 10px; display: inline-block; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    img { width: 200px; margin-top: 20px; }
+    a { display: inline-block; margin-top: 20px; color: #007BFF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Data berhasil disimpan!</h2>
+    <p>Halo, <strong>{{ nama }}</strong> 👋</p>
+    <p>Berikut QR Code kamu:</p>
+    <img src="{{ qr_path }}" alt="QR Code">
+    <br>
+    <a href="/">⬅ Kembali ke form</a>
+  </div>
+</body>
+</html>
+

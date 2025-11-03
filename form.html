@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Data Peserta</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f7f7f7; padding: 50px; }
+    form { background: #fff; padding: 25px; border-radius: 10px; max-width: 400px; margin: auto; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    input { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; }
+    button { background-color: #007BFF; color: white; padding: 10px; width: 100%; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background-color: #0056b3; }
+    label { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Form Pendaftaran Peserta</h2>
+  
+  <form action="/submit" method="POST">
+    
+    <label>ID (3 Angka):</label>
+    <input type="text" name="id" placeholder="Contoh: 123" required 
+           maxlength="3" pattern="[0-9]{3}" title="ID harus 3 angka, contoh: 001">
+
+    <label>Nama Lengkap:</label>
+    <input type="text" name="nama" placeholder="Contoh: Budi Santoso" required>
+
+    <label>Email (Gmail):</label>
+    <input type="email" name="email" placeholder="contoh@gmail.com" required
+           pattern="^[a-zA-Z0-9._%+-]+@gmail\.com$" 
+           title="Email harus menggunakan @gmail.com">
+
+    <button type="submit">Kirim & Buat QR</button>
+  </form>
+
+</body>
+</html>
